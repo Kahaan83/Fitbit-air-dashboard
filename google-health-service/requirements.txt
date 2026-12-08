@@ -1,7 +1,7 @@
 google-auth-oauthlib==1.2.1
 google-auth-httplib2==0.2.0
 google-auth==2.35.0
-requests==2.32.3
+requests==2.33.0
 fastapi==0.115.5
 uvicorn[standard]==0.32.1
 numpy==2.1.3
